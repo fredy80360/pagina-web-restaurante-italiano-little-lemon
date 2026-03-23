@@ -1,31 +1,31 @@
 # 🍋 Restaurante Italiano Little Lemon
 
-<!-- Badges -->
-![HTML5](https://img.shields.io/badge/HTML5-E34C26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg?style=for-the-badge)
+<div align="center">
 
----
+[![HTML5](https://img.shields.io/badge/HTML5-E34C26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/es/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/es/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/es/docs/Web/JavaScript)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Pillow](https://img.shields.io/badge/Pillow-Library-blue?style=for-the-badge&logo=python&logoColor=white)](https://pypi.org/project/Pillow/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
+[![Open Source](https://img.shields.io/badge/Open%20Source-Love-orange?style=for-the-badge&logo=open-source-initiative&logoColor=white)](https://opensource.org/)
 
-## 📋 Tabla de Contenidos
+</div>
 
-- [Descripción del Proyecto](#descripción-del-proyecto)
-- [Características Clave](#características-clave)
-- [Requisitos Previos](#requisitos-previos)
-- [Instalación](#instalación)
+## 📋 Tabla de Contenido
+- [Descripción del Proyecto](#descripcion)
+- [Características Clave](#caracteristicas)
+- [Requisitos Previos](#requisitos)
+- [Instalación](#instalacion)
 - [Uso](#uso)
-- [Estructura del Proyecto](#estructura-del-proyecto)
-- [Personalización](#personalización)
+- [Estructura del Proyecto](#estructura)
+- [Personalización](#personalizacion)
 - [Contribuciones](#contribuciones)
 - [Agradecimientos](#agradecimientos)
 - [Contacto](#contacto)
-
 ---
+## <span id="descripcion"></span> 🎯 Descripción del Proyecto
 
-## 🎯 Descripción del Proyecto
 
 **Little Lemon** es un sitio web moderno y responsivo para un restaurante italiano. Este proyecto combina **HTML5**, **CSS3** y **JavaScript** para crear una experiencia de usuario atractiva que muestra el menú, información del restaurante y elementos visuales cautivadores.
 
@@ -35,7 +35,7 @@ El proyecto incluye optimización de imágenes y un script Python para gestionar
 
 ---
 
-## ⭐ Características Clave
+## <span id="caracteristicas"></span> ✨ Características Clave
 
 ✅ **Diseño Responsivo** - Se adapta perfectamente a dispositivos móviles, tablets y escritorio  
 ✅ **Galería de Platos** - Muestra tus mejores creaciones culinarias (pastas, pizzas, ensaladas, postres)  
@@ -47,7 +47,7 @@ El proyecto incluye optimización de imágenes y un script Python para gestionar
 
 ---
 
-## 📦 Requisitos Previos
+## <span id="requisitos"></span> 🛠️ Requisitos Previos
 
 Antes de comenzar, asegúrate de tener lo siguiente instalado:
 
@@ -58,12 +58,12 @@ Antes de comenzar, asegúrate de tener lo siguiente instalado:
 
 ---
 
-## 🚀 Instalación
+## <span id="instalacion"></span> 🚀 Instalación
 
 ### Paso 1: Clonar el Repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/restaurante-little-lemon.git
+git clone https://github.com/JFrivasIngCode/restaurante-little-lemon.git
 cd restaurante-little-lemon
 ```
 
@@ -99,7 +99,7 @@ python -m http.server 8000
 
 ---
 
-## 💻 Uso
+## <span id="uso"></span> 🧑‍🍳 Uso
 
 ### Navegar por el Sitio Web
 
@@ -142,7 +142,7 @@ python redimensionar_todo.py
 
 ---
 
-## 📁 Estructura del Proyecto
+## <span id="estructura"></span> 📁 Estructura del Proyecto
 
 ```
 restaurante-little-lemon/
@@ -167,7 +167,7 @@ restaurante-little-lemon/
 
 ---
 
-## 🎨 Personalización
+## <span id="personalizacion"></span> 🎨 Personalización
 
 ### Cambiar Colores de Tema
 
@@ -185,6 +185,8 @@ Edita `css/style.css`:
 ### Modificar el Contenido HTML
 
 ```html
+
+
 <!-- Cambiar título del restaurante -->
 <h1>Restaurante Little Lemon</h1>
 
@@ -203,8 +205,7 @@ Edita `index.html` o `js/app.js` según sea necesario para actualizar el conteni
 3. Actualiza las referencias en `index.html` o `js/app.js`
 
 ---
-
-## 🤝 Contribuciones
+## <span id="contribuciones"></span> 🤝 Contribuciones
 
 ¡Las contribuciones son bienvenidas! Por favor:
 
@@ -255,19 +256,18 @@ Bienvenido a Little Lemon, un restaurante de comida mediterránea que ofrece una
 
 ## 🚀 Instalación
 
-1. Clona el repositorio: `git clone https://github.com/your-username/little-lemon.git`
+1. Clona el repositorio: `git clone https://github.com/JFrivasIngCode/little-lemon.git`
 2. Instala las dependencias: `npm install`
 3. Ejecuta la aplicación: `npm start`
 
 ---
-
-## 🙏 Agradecimientos
+## <span id="agradecimientos"></span> 🙏 Agradecimientos
 
 Este proyecto fue desarrollado con pasión por la gastronomía italiana y la tecnología web moderna.
 
 Agradecemos especialmente a:
 
-- 👨‍💻 **Inspiración del equipo de diseño** - Por las ideas creativas
+- 👨‍💻 **Inspiración de JFrivas** - Por las ideas creativas
 - 🎨 **Comunidad open-source** - Por las herramientas y librerías utilizadas
 - 📸 **Fotógrafos** - Por las imágenes de alta calidad de los platos
 - 🍝 **Tradición italiana** - Por la herencia culinaria que representa este proyecto
@@ -276,7 +276,7 @@ Agradecemos especialmente a:
 
 - [Normalize.css](https://necolas.github.io/normalize.css/) - Normalización CSS
 - [Python](https://www.python.org/) - Automatización y procesamiento
-- [Pillow](https://python-pillow.org/) - Procesamiento de imágenes
+- [Pillow](https://pypi.org/project/Pillow/) - Procesamiento de imágenes
 
 ---
 
@@ -286,14 +286,14 @@ Este proyecto está bajo la licencia **MIT**. Consulta el archivo `LICENSE` para
 
 ---
 
-## 📞 Contacto
+## <span id="contacto"></span> 📬 Contacto
 
 ¿Preguntas o sugerencias?
 
-- **Email:** jfrivas@littlelemon.com
+- **Email:** [fredyrivas0714@.com](mailto:fredyrivas0714@.com)
 - **LinkedIn:** [jfriva]
-- **GitHub:** [fredy80360]
-- **Website:** [JFRivas.com]
+- **GitHub:** [JFrivasIngCode]
+- **Website:** [https://jfrivasingcode.github.io/acerca-de-john-fredy-rivas/]
 
 ---
 
@@ -301,6 +301,6 @@ Este proyecto está bajo la licencia **MIT**. Consulta el archivo `LICENSE` para
 
 **⭐ Si te gustó este proyecto, dale una estrella en GitHub ⭐**
 
-Hecho con ❤️ para amantes de la comida italiana y la tecnología web
+Hecho con ❤️ Por JFrivas para amantes de la comida italiana y la tecnología web
 
 </div>
